@@ -18,7 +18,7 @@ Type text → preview the dots live → export G-code → send it to the printer
 |---|---|
 | `DOTv1.2.exe` | Windows 10 / 11 (64-bit), about 17 MB |
 
-Single-file portable build. No installer, no Python, no runtime libraries. Copy it anywhere and double-click.
+Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
 > If Windows SmartScreen blocks the first launch, click *More info* → *Run anyway*. The executable is not code-signed, which is the normal prompt for unsigned binaries.
 

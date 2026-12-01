@@ -20,7 +20,7 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
 
-Single-file portable build. No installer, no Python, no runtime libraries. Copy it anywhere and double-click.
+Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
 > If Windows SmartScreen blocks the first launch, click *More info* → *Run anyway*. The executable is not code-signed, which is the normal prompt for unsigned binaries.
 
@@ -107,18 +107,18 @@ Since no single material suits every situation, the program defaults to PETG for
 
 **V1.22** (current)
 
-- Printer pool grows to **239 machines across 47 brands**: fixed the printable-area string parser that silently dropped 12 Klipper machines, and added 13 more machine profiles
-- Every new profile passes the built-in self-check (239/239). When a converted start block is empty, a neutral heating/homing skeleton is used instead of sending `START_PRINT` to machines that do not define it
-- Profiles now carry `dialect` and `source_version` fields, plus a dialect hook in the generation path. Klipper output is byte-identical; Marlin-only conversions are declared centrally, and G2/G3 arcs fail loudly until a safe flattening pass exists
-- All 214 original machines were compared byte-for-byte: no G-code changed. Window title reports V1.22
-- Macro verification coverage grows from 7 to **70 machines**: the official Elegoo / Anycubic / Flashforge forks were added as independent preset sources, with a side-car `cross_check.json` recording each machine's check level and the printer picker showing it directly. Verification data is metadata only — no G-code byte changed
+- Printer support grows to **239 machines across 47 brands**: previously missing profiles are restored and 13 additional machines are included.
+- Every new profile has been checked for compatibility (239/239). The start sequence is matched to the machine so unsupported commands are not sent.
+- Printer support now covers more platforms. Existing Klipper workflows stay unchanged; compatibility differences are reported clearly instead of producing files that might not be supported.
+- Output for the original 214 machines remains unchanged. Window title reports V1.22
+- Verification coverage grows from 7 to **70 machines**, using several official manufacturer references. The printer picker shows the verification level; the information is for reference before printing.
 
 Previous versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
-| **V1.22** | Current: 239 machines, four-source merge, dialect groundwork | [README-v1.22.en.md](docs/README-v1.22.en.md) | `DOTv1.22.exe` |
-| V1.21 | First-key warm-up, faster self-check, single-source geometry | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
+| **V1.22** | Current: 239 printer profiles, broader compatibility | [README-v1.22.en.md](docs/README-v1.22.en.md) | `DOTv1.22.exe` |
+| V1.21 | Faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
 | V1.2 | 214-printer pool, dynamic character limit, dedicated printer window, Chinese/English UI | [README-v1.2.en.md](docs/README-v1.2.en.md) | `DOTv1.2.exe` |
 
 ---

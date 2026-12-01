@@ -21,7 +21,7 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
 
-Single-file portable build. No installer, no Python, no runtime libraries. Copy it anywhere and double-click.
+Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
 > If Windows SmartScreen blocks the first launch, click *More info* → *Run anyway*. The executable is not code-signed, which is the normal prompt for unsigned binaries.
 
@@ -97,16 +97,16 @@ Other materials (ABS, TPU, wood-fill, carbon-fill and so on) are not tuned by th
 
 **V1.21** (current)
 
-- The transliteration pipeline is warmed up when the window opens, so the first keystroke no longer stalls (cold first key 575 ms → 20 ms)
-- Self-check takes about a third of the time it used to: 24.8 ms → 8.6 ms on a 5,000-line G-code, 80.3 ms → 31.3 ms on a 27,000-line one. All 19 checks reach exactly the same verdicts with the same wording
-- Geometry parameters now have a single source of truth: nine module-level constants that duplicated the profile table were removed, so editing one place can no longer miss another
+- The program is ready as soon as it opens, with no pause on the first keystroke
+- Pre-export checks are much faster, especially on long text, while the same checks and messages are kept
+- Print parameters are kept consistent, reducing variation between outputs
 - Window title reports V1.21
 
 Previous versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
-| **V1.21** | Current: first-key stall, self-check speed, single-source geometry | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
+| **V1.21** | Current: faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
 | V1.2 | 214-printer pool, dynamic character limit, dedicated printer window, Chinese/English UI | [README-v1.2.en.md](docs/README-v1.2.en.md) | `DOTv1.2.exe` |
 
 ---

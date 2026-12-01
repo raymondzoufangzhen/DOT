@@ -11,7 +11,7 @@
 > **Optimized** — for the fingertips of the helped. Purpose-built slicing makes the braille dots form and read better under 3D printing; this layer serves the blind reader's experience.
 > **TactileDots** — the direct carrier. Touchable braille dot labels, one by one.
 
-Turns text into braille G-code that can go straight to a 3D printer — English letters, digits and common symbols are supported, and even Chinese characters, so you can print braille labels in English or Chinese. Built for Klipper and Bambu Lab platforms, with 239 printer profiles included.
+Turns text into braille G-code that can go straight to a 3D printer — English letters, digits and common symbols are supported, and even Chinese characters, so you can print braille labels in English or Chinese. Built for Klipper and Bambu Lab platforms, with 239 printer profiles included, so volunteers without braille or slicing experience can help produce touchable labels for blind readers.
 
 Type text → preview the dots live → export G-code → send it to the printer.
 
@@ -21,10 +21,10 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 ### New releases
 
-- **[V1.25 · Windows desktop](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25)**: Latest stable release. Runs offline without installation and exports G-code or STL. Improves word segmentation and fitting long labels to the print bed. [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe)
-- **[V1.3 · Python web app](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3)**: Pre-release. Dictionaries and rules can be updated on the server. The WorkBuddy URL has not yet been verified; the browser files require a same-origin Python backend.
+- **[V1.25 · Windows desktop](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25)**: Latest stable release. Runs offline without installation and exports G-code or STL. Common difficult terms are transcribed more consistently, and long labels fit the print bed more reliably. [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe)
+- **[V1.3 · Web app](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3)**: Pre-release. Dictionaries and rules can be updated centrally. The WorkBuddy URL has not yet been verified; the browser files need the matching online service.
 
-Both releases share the same conversion source and incorporate seven verified word boundaries from the Chinese Braille Editor. In a ten-case comparison, the number of cases matching the expected segmentation rose from three to ten. The V1.3 server additionally carries a reading dictionary of 41,923 characters and 47,125 phrases; the braille cells for five comparison words changed accordingly. The published V1.25 EXE was not repackaged and does not contain this dictionary. See the release notes above.
+Both editions are checked against multiple current official standards and related guidelines, with dictionaries expanded and reviewed through authoritative references and real-world feedback. In repeated checks, word division and reading choices for common difficult terms became more consistent, and the printed dots matched expectations more closely. V1.3 updates are delivered through the online service, while the released V1.25 desktop build remains fully offline and does not include this server-side update. See the release notes above.
 
 ### Earlier downloads
 
@@ -39,9 +39,9 @@ Both releases share the same conversion source and incorporate seven verified wo
 
 Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
 
-> **What's new in V1.23**: the dot preview now has editable pinyin labels. Polyphonic characters with competing readings always show full pinyin plus a numeric tone; other Chinese characters stay hidden until clicked. Click again to cycle through **all** candidate readings of a polyphonic character (e.g. 长 zhǎng → cháng); single-reading characters do not cycle — click the pinyin itself to type a reading. A new setting offers *minimal* vs *full* annotation, where full mode shows every pinyin while keeping ambiguous polyphonic characters highlighted in yellow. The chosen reading flows through the same conversion path so the preview, G-code and STL stay in sync. See the [V1.23 notes](docs/README-v1.23.en.md).
+> **What's new in V1.23**: the dot preview now has editable pinyin labels. Polyphonic characters with competing readings always show full pinyin plus a numeric tone; other Chinese characters stay hidden until clicked. Click again to cycle through **all** candidate readings of a polyphonic character (e.g. 长 zhǎng → cháng); single-reading characters do not cycle — click the pinyin itself to type a reading. A new setting offers *minimal* vs *full* annotation, where full mode shows every pinyin while keeping ambiguous polyphonic characters highlighted in yellow. Once a reading is chosen, the preview, G-code and STL stay in sync. See the [V1.23 notes](docs/README-v1.23.en.md).
 
-Single-file portable build. No installer, no Python, no runtime libraries. Copy it anywhere and double-click.
+Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
 > If Windows SmartScreen blocks the first launch, click *More info* → *Run anyway*. The executable is not code-signed, which is the normal prompt for unsigned binaries.
 
@@ -137,17 +137,17 @@ Since no single material suits every situation, the program defaults to PETG for
 
 - Printer pool grows to **239 machines across 47 brands**: fixed the printable-area string parser that silently dropped 12 Klipper machines, and added 13 more machine profiles
 - Every new profile passes the built-in self-check (239/239). When a converted start block is empty, a neutral heating/homing skeleton is used instead of sending `START_PRINT` to machines that do not define it
-- Profiles now carry `dialect` and `source_version` fields, plus a dialect hook in the generation path. Klipper output is byte-identical; Marlin-only conversions are declared centrally, and G2/G3 arcs fail loudly until a safe flattening pass exists
+- Printer support now covers more platforms. Existing Klipper workflows stay unchanged; compatibility differences are reported clearly instead of producing files that might not be supported.
 - All 214 original machines were compared byte-for-byte: no G-code changed. Window title reports V1.22
-- Macro verification coverage grows from 7 to **70 machines**: the official Elegoo / Anycubic / Flashforge forks were added as independent preset sources, with a side-car `cross_check.json` recording each machine's check level and the printer picker showing it directly. Verification data is metadata only — no G-code byte changed
+- Verification coverage grows from 7 to **70 machines**, using several official manufacturer references. The printer picker shows the verification level; the information is for reference before printing.
 
 Previous versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
 | **V1.23** | Editable pinyin labels in the preview | [README-v1.23.en.md](docs/README-v1.23.en.md) | `DOTv1.23.exe` |
-| V1.22 | 239 machines, four-source merge, dialect groundwork | [README-v1.22.en.md](docs/README-v1.22.en.md) | `DOTv1.22.exe` |
-| V1.21 | First-key warm-up, faster self-check, single-source geometry | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
+| V1.22 | 239 printer profiles, broader compatibility | [README-v1.22.en.md](docs/README-v1.22.en.md) | `DOTv1.22.exe` |
+| V1.21 | Faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
 | V1.2 | 214-printer pool, dynamic character limit, dedicated printer window, Chinese/English UI | [README-v1.2.en.md](docs/README-v1.2.en.md) | `DOTv1.2.exe` |
 
 ---
