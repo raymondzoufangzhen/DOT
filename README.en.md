@@ -24,7 +24,7 @@ Type text → preview the dots live → export G-code → send it to the printer
 - **[V1.25 · Windows desktop](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25)**: Latest stable release. Runs offline without installation and exports G-code or STL. Improves word segmentation and fitting long labels to the print bed. [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe)
 - **[V1.3 · Python web app](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3)**: Pre-release. Dictionaries and rules can be updated on the server. The WorkBuddy URL has not yet been verified; the browser files require a same-origin Python backend.
 
-Both releases use the same conversion engine and incorporate seven verified word boundaries from the Chinese Braille Editor. In a ten-case comparison, the number of cases matching the expected segmentation rose from three to ten. See the release notes above.
+Both releases share the same conversion source and incorporate seven verified word boundaries from the Chinese Braille Editor. In a ten-case comparison, the number of cases matching the expected segmentation rose from three to ten. The V1.3 server additionally carries a reading dictionary of 41,923 characters and 47,125 phrases; the braille cells for five comparison words changed accordingly. The published V1.25 EXE was not repackaged and does not contain this dictionary. See the release notes above.
 
 ### Earlier downloads
 

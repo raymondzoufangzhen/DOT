@@ -26,7 +26,7 @@
 - **[V1.25 · Windows 单机版](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25)**：最新正式版，免安装，可离线转写并导出 G-code 或 STL。改进了分词和超长标签的热床适配。[下载 DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe)
 - **[V1.3 · Python 网页版](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3)**：预发行。词库和规则可在服务端统一更新。WorkBuddy 在线地址尚未验证；前端附件需配合同源 Python 后端运行。
 
-两版共用的转写引擎吸收了汉盲翻译编辑器校核的 7 条词界数据；10 个对照样例中，符合预期的由 3 个增至 10 个。详见上方发行说明。
+两版源码共用的转写引擎吸收了汉盲翻译编辑器校核的 7 条词界数据；10 个对照样例中，符合预期的由 3 个增至 10 个。V1.3 服务端另装入 41,923 字与 47,125 条词组的读音词典，5 个对照词条的盲文点位随之改变；已发布的 V1.25 EXE 未重新打包，仍不含该词典。详见上方发行说明。
 
 ### 旧版下载
 
