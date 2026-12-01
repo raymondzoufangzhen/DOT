@@ -25,7 +25,7 @@
 
 | 产品线 | 版本 | 下载与说明 | 适用场景 |
 |---|---|---|---|
-| 网页版 | V1.3 | [发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | 浏览器访问，词库和规则由服务端统一更新，打开网页即可使用。 |
+| 网页版 | V1.3 | [立即在线使用](https://dot-web-358202-4-1318478150.sh.run.tcloudbase.com/) · [发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | 浏览器访问，词库和规则由服务端统一更新，打开网页即可使用。 |
 | Windows 单机版 | V1.25 | [发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25) · [下载 DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe) | 可离线转写并导出 G-code 或 STL；常见易错词更稳定，长标签适配更好。 |
 | Windows 单机版 | V1.23 | [说明](docs/README-v1.23.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.23/DOTv1.23.exe) | 可调拼音标签、多音字读音轮换。 |
 | Windows 单机版 | V1.22 | [说明](docs/README-v1.22.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.22/DOTv1.22.exe) | 239 台机型与更广适配范围。 |

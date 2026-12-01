@@ -23,7 +23,7 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 | Product line | Version | Download and notes | Use |
 |---|---|---|---|
-| Web app | V1.3 | [Release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | Browser access; dictionaries and rules are updated centrally on the server, ready to use in the browser. |
+| Web app | V1.3 | [Use it online](https://dot-web-358202-4-1318478150.sh.run.tcloudbase.com/) · [Release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | Browser access; dictionaries and rules are updated centrally on the server, ready to use in the browser. |
 | Windows desktop | V1.25 | [Release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25) · [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe) | Offline transcription and G-code/STL export; more consistent difficult terms and better long-label fitting. |
 | Windows desktop | V1.23 | [Notes](docs/README-v1.23.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.23/DOTv1.23.exe) | Editable pinyin labels and reading choices. |
 | Windows desktop | V1.22 | [Notes](docs/README-v1.22.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.22/DOTv1.22.exe) | 239 printer profiles and broader compatibility. |
