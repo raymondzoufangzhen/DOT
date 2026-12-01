@@ -19,6 +19,12 @@
 
 ---
 
+
+## DOT V1.25 / V1.3
+
+- **单机版 V1.25（Windows）**：保留桌面界面和离线导出，更新 GF §12 分词与热床截断算法。正式下载以 Releases 为准。
+- **Python 网页版 V1.3**：免安装，使用弹出式设置、实时点阵预览及 STL / G-code 导出。V1.3 线上链接待发布验证后补充。
+
 ## 下载
 
 **前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest) 下载最新版**
