@@ -49,13 +49,13 @@
 
 | 项目 | 要求 |
 |---|---|
-| 固件 | Klipper 方言（依赖 `SET_VELOCITY_LIMIT`、`EXCLUDE_OBJECT`、G2/G3 圆弧、M83 相对挤出） |
+| 固件 | Klipper 固件（依赖 `SET_VELOCITY_LIMIT`、`EXCLUDE_OBJECT`、G2/G3 圆弧、M83 相对挤出） |
 | 可打印区 | 宽、深均 ≥ 150 mm |
 | 喷嘴 | 0.4 mm |
 
 拓竹 P1P / X1 / A1 / A1 mini / H2D 走厂商私有通道：裸 G-code 可通过 Bambu Connect 或 LAN 开发者模式提交。
 
-Marlin、RepRapFirmware、Repetier 方言机型不在支持范围。
+Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 ---
 

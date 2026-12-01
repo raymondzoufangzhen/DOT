@@ -48,13 +48,13 @@
 
 | 项目 | 要求 |
 |---|---|
-| 固件 | Klipper 方言（依赖 `SET_VELOCITY_LIMIT`、`EXCLUDE_OBJECT`、G2/G3 圆弧、M83 相对挤出）；Marlin / RRF 机型暂不支持 |
+| 固件 | Klipper 固件（依赖 `SET_VELOCITY_LIMIT`、`EXCLUDE_OBJECT`、G2/G3 圆弧、M83 相对挤出）；Marlin / RRF 机型暂不支持 |
 | 可打印区 | 宽、深均 ≥ 150 mm |
 | 喷嘴 | 0.4 mm |
 
 拓竹 P1P / X1 / A1 / A1 mini / H2D 走厂商私有通道：裸 G-code 可通过 Bambu Connect 或 LAN 开发者模式提交。
 
-Marlin、RepRapFirmware、Repetier 方言机型不在支持范围。
+Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 ---
 
@@ -119,7 +119,7 @@ Marlin、RepRapFirmware、Repetier 方言机型不在支持范围。
 
 | 版本 | 说明 | 文档 | 程序 |
 |---|---|---|---|
-| **V1.22** | 当前版本，239 机型、四源合并、方言层准备 | [README-v1.22.md](docs/README-v1.22.md) | `DOTv1.22.exe` |
+| **V1.22** | 当前版本，239 台机型、适配范围更广 | [README-v1.22.md](docs/README-v1.22.md) | `DOTv1.22.exe` |
 | V1.21 | 打开更快、检查更快、打印点位更稳定 | [README-v1.21.md](docs/README-v1.21.md) | `DOTv1.21.exe` |
 | V1.2 | 214 机型池、动态字数上限、独立机型窗口、中英切换 | [README-v1.2.md](docs/README-v1.2.md) | `DOTv1.2.exe` |
 

@@ -44,13 +44,13 @@ Prerequisites:
 
 | Item | Requirement |
 |---|---|
-| Firmware | Klipper dialect (relies on `SET_VELOCITY_LIMIT`, `EXCLUDE_OBJECT`, G2/G3 arcs, M83 relative extrusion) |
+| Firmware | Klipper firmware (relies on `SET_VELOCITY_LIMIT`, `EXCLUDE_OBJECT`, G2/G3 arcs, M83 relative extrusion) |
 | Build volume | Printable width and depth both ≥ 150 mm |
 | Nozzle | 0.4 mm |
 
 Bambu Lab P1P / X1 / A1 / A1 mini / H2D go through the vendor's own channel: raw G-code can be submitted via Bambu Connect or LAN developer mode.
 
-Marlin, RepRapFirmware and Repetier dialect machines are not supported.
+Marlin, RepRapFirmware and Repetier machines are not supported.
 
 ---
 

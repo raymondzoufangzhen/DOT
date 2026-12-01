@@ -68,13 +68,13 @@ Prerequisites:
 
 | Item | Requirement |
 |---|---|
-| Firmware | Klipper dialect (relies on `SET_VELOCITY_LIMIT`, `EXCLUDE_OBJECT`, G2/G3 arcs, M83 relative extrusion); Marlin / RRF are not supported yet |
+| Firmware | Klipper firmware (relies on `SET_VELOCITY_LIMIT`, `EXCLUDE_OBJECT`, G2/G3 arcs, M83 relative extrusion); Marlin / RRF are not supported yet |
 | Build volume | Printable width and depth both ≥ 150 mm |
 | Nozzle | 0.4 mm |
 
 Bambu Lab P1P / X1 / A1 / A1 mini / H2D go through the vendor's own channel: raw G-code can be submitted via Bambu Connect or LAN developer mode.
 
-Marlin, RepRapFirmware and Repetier dialect machines are not supported.
+Marlin, RepRapFirmware and Repetier machines are not supported.
 
 ---
 
@@ -138,7 +138,7 @@ Since no single material suits every situation, the program defaults to PETG for
 - Printer pool grows to **239 machines across 47 brands**: fixed the printable-area string parser that silently dropped 12 Klipper machines, and added 13 more machine profiles
 - Every new profile passes the built-in self-check (239/239). When a converted start block is empty, a neutral heating/homing skeleton is used instead of sending `START_PRINT` to machines that do not define it
 - Printer support now covers more platforms. Existing Klipper workflows stay unchanged; compatibility differences are reported clearly instead of producing files that might not be supported.
-- All 214 original machines were compared byte-for-byte: no G-code changed. Window title reports V1.22
+- Output for the original 214 machines remains unchanged. Window title reports V1.22
 - Verification coverage grows from 7 to **70 machines**, using several official manufacturer references. The printer picker shows the verification level; the information is for reference before printing.
 
 Previous versions:
