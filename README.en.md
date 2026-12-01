@@ -134,7 +134,7 @@ Since no single material suits every situation, the program defaults to PETG for
 - Output for the original 214 machines remains unchanged. Window title reports V1.22
 - Verification coverage grows from 7 to **70 machines**, using several official manufacturer references. The printer picker shows the verification level; the information is for reference before printing.
 
-Previous versions:
+Other versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
