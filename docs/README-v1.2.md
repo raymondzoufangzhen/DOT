@@ -14,7 +14,7 @@
 
 ## 下载
 
-**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest) 下载最新版**
+**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases) 查看各版本**
 
 | 文件 | 说明 |
 |---|---|
@@ -94,7 +94,7 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 ## 版本
 
-**V1.2**（当前版本）
+**V1.2**
 
 - 机型池扩至 214 台 / 47 品牌，覆盖宽深均 ≥ 150 mm 的 Klipper 与拓竹机型
 - 输入字数上限改为按机型可打印宽度动态判断，不再套用固定 220 mm 规则

@@ -1,4 +1,4 @@
-> **This is the archived V1.21 document and is no longer updated.** See [README.md](../README.md) for the current version, and the [v1.21 release](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.21) for the V1.21 build.
+> **This document describes V1.21.** See [README.md](../README.md) for the maintained overview and the [v1.21 release](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.21) for the V1.21 build.
 
 **English** | [简体中文](README-v1.21.md)
 
@@ -12,14 +12,14 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 ## Download
 
-**Get the latest build from [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest)**
+**Browse [Releases](https://github.com/raymondzoufangzhen/DOT/releases) for all builds**
 
 | File | Notes |
 |---|---|
-| `DOTv1.21.exe` | **Latest**, Windows 10 / 11 (64-bit), about 17 MB |
-| `DOTv1.2.exe` | Previous version, still downloadable |
+| `DOTv1.21.exe` | Windows 10 / 11 (64-bit), about 17 MB |
+| `DOTv1.2.exe` | Still downloadable |
 
-Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
+Each release keeps its own build and documentation; updates are published separately and downloads remain available: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
 
 Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
@@ -95,18 +95,18 @@ Other materials (ABS, TPU, wood-fill, carbon-fill and so on) are not tuned by th
 
 ## Version
 
-**V1.21** (current)
+**V1.21**
 
 - The program is ready as soon as it opens, with no pause on the first keystroke
 - Pre-export checks are much faster, especially on long text, while the same checks and messages are kept
 - Print parameters are kept consistent, reducing variation between outputs
 - Window title reports V1.21
 
-Previous versions:
+Other versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
-| **V1.21** | Current: faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
+| **V1.21** | Faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
 | V1.2 | 214-printer pool, dynamic character limit, dedicated printer window, Chinese/English UI | [README-v1.2.en.md](docs/README-v1.2.en.md) | `DOTv1.2.exe` |
 
 ---
@@ -123,4 +123,4 @@ Closed source, all rights reserved. Free to use for personal, teaching and other
 
 See [LICENSE](../LICENSE) for the full terms, which govern.
 
-Dot positions follow the current Chinese national braille standard; the dot geometry and its parameters are this project's own implementation.
+Dot positions follow the current national braille standard and related guidelines; dictionaries and transcription results are reviewed and expanded through authoritative references and real-world feedback.

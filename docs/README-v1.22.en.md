@@ -10,15 +10,15 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 ## Download
 
-**Get the latest build from [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest)**
+**Browse [Releases](https://github.com/raymondzoufangzhen/DOT/releases) for all builds**
 
 | File | Notes |
 |---|---|
-| `DOTv1.22.exe` | **Latest**, Windows 10 / 11 (64-bit), about 17 MB |
-| `DOTv1.21.exe` | Previous version, still downloadable |
-| `DOTv1.2.exe` | Older version, still downloadable |
+| `DOTv1.22.exe` | Windows 10 / 11 (64-bit), about 17 MB |
+| `DOTv1.21.exe` | Still downloadable |
+| `DOTv1.2.exe` | Still downloadable |
 
-Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
+Each release keeps its own build and documentation; updates are published separately and downloads remain available: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
 
 Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
@@ -105,7 +105,7 @@ Since no single material suits every situation, the program defaults to PETG for
 
 ## Version
 
-**V1.22** (current)
+**V1.22**
 
 - Printer support grows to **239 machines across 47 brands**: previously missing profiles are restored and 13 additional machines are included.
 - Every new profile has been checked for compatibility (239/239). The start sequence is matched to the machine so unsupported commands are not sent.
@@ -113,11 +113,11 @@ Since no single material suits every situation, the program defaults to PETG for
 - Output for the original 214 machines remains unchanged. Window title reports V1.22
 - Verification coverage grows from 7 to **70 machines**, using several official manufacturer references. The printer picker shows the verification level; the information is for reference before printing.
 
-Previous versions:
+Other versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
-| **V1.22** | Current: 239 printer profiles, broader compatibility | [README-v1.22.en.md](docs/README-v1.22.en.md) | `DOTv1.22.exe` |
+| **V1.22** | 239 printer profiles, broader compatibility | [README-v1.22.en.md](docs/README-v1.22.en.md) | `DOTv1.22.exe` |
 | V1.21 | Faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](docs/README-v1.21.en.md) | `DOTv1.21.exe` |
 | V1.2 | 214-printer pool, dynamic character limit, dedicated printer window, Chinese/English UI | [README-v1.2.en.md](docs/README-v1.2.en.md) | `DOTv1.2.exe` |
 
@@ -135,4 +135,4 @@ Closed source, all rights reserved. Free to use for personal, teaching and other
 
 See [LICENSE](../LICENSE) for the full terms, which govern.
 
-Dot positions follow the current Chinese national braille standard; the dot geometry and its parameters are this project's own implementation.
+Dot positions follow the current national braille standard and related guidelines; dictionaries and transcription results are reviewed and expanded through authoritative references and real-world feedback.

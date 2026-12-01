@@ -1,4 +1,4 @@
-> **This is the archived V1.2 document and is no longer updated.** See [README.md](../README.md) for the current version, and the [v1.2 release](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.2) for the V1.2 build.
+> **This document describes V1.2.** See [README.md](../README.md) for the maintained overview and the [v1.2 release](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.2) for the V1.2 build.
 
 **English** | [简体中文](README-v1.2.md)
 
@@ -12,7 +12,7 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 ## Download
 
-**Get the latest build from [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest)**
+**Browse [Releases](https://github.com/raymondzoufangzhen/DOT/releases) for all builds**
 
 | File | Notes |
 |---|---|
@@ -92,7 +92,7 @@ Other materials (ABS, TPU, wood-fill, carbon-fill and so on) are not tuned by th
 
 ## Version
 
-**V1.2** (current)
+**V1.2**
 
 - Printer pool expanded to 214 machines across 47 brands, covering Klipper and Bambu Lab models with width and depth both ≥ 150 mm
 - Character limit now derived from each machine's printable width instead of a fixed 220 mm rule
@@ -114,4 +114,4 @@ Closed source, all rights reserved. Free to use for personal, teaching and other
 
 See [LICENSE](../LICENSE) for the full terms, which govern.
 
-Dot positions follow the current Chinese national braille standard; the dot geometry and its parameters are this project's own implementation.
+Dot positions follow the current national braille standard and related guidelines; dictionaries and transcription results are reviewed and expanded through authoritative references and real-world feedback.

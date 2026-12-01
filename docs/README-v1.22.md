@@ -12,15 +12,15 @@
 
 ## 下载
 
-**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest) 下载最新版**
+**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases) 查看各版本**
 
 | 文件 | 说明 |
 |---|---|
-| `DOTv1.22.exe` | **最新版**，Windows 10 / 11（64 位），约 17 MB |
+| `DOTv1.22.exe` | Windows 10 / 11（64 位），约 17 MB |
 | `DOTv1.21.exe` | 上一版，保留可下载 |
-| `DOTv1.2.exe` | 更早版本，保留可下载 |
+| `DOTv1.2.exe` | 保留可下载 |
 
-各版本的程序与文档并存，旧版不会被覆盖：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
+各版本的程序与文档并存，持续更新，不覆盖既有下载：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
 
 单文件绿色版，免安装，也不需要额外运行库。复制到任意目录双击即可运行。
 
@@ -107,7 +107,7 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 ## 版本
 
-**V1.22**（当前版本）
+**V1.22**
 
 - 机型覆盖扩大到 **239 台 / 47 品牌**：补齐此前遗漏的机型，并新增 13 台经过适配的机型。
 - 新增机型全部完成适配验证（239/239），启动流程按机型自动匹配，避免向不支持的机型发送不兼容指令。
@@ -115,11 +115,11 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 - 原有 214 台机型的导出效果保持不变；界面标题同步为 V1.22
 - 启动与结束设置的核对覆盖从 7 台扩至 **70 台**，参考多家厂商公开资料交叉确认；机型选择窗口直接显示核对级别，供打印前参考。
 
-历史版本：
+其他版本：
 
 | 版本 | 说明 | 文档 | 程序 |
 |---|---|---|---|
-| **V1.22** | 当前版本，239 台机型、适配范围更广 | [README-v1.22.md](docs/README-v1.22.md) | `DOTv1.22.exe` |
+| **V1.22** | 239 台机型、适配范围更广 | [README-v1.22.md](docs/README-v1.22.md) | `DOTv1.22.exe` |
 | V1.21 | 打开更快、检查更快、打印点位更稳定 | [README-v1.21.md](docs/README-v1.21.md) | `DOTv1.21.exe` |
 | V1.2 | 214 机型池、动态字数上限、独立机型窗口、中英切换 | [README-v1.2.md](docs/README-v1.2.md) | `DOTv1.2.exe` |
 

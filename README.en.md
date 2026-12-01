@@ -19,27 +19,20 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 ## Download
 
-### New releases
+**Browse [Releases](https://github.com/raymondzoufangzhen/DOT/releases) for all builds.** DOT is updated release by release; each version keeps its own build and documentation.
 
-- **[V1.25 · Windows desktop](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25)**: Latest stable release. Runs offline without installation and exports G-code or STL. Common difficult terms are transcribed more consistently, and long labels fit the print bed more reliably. [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe)
-- **[V1.3 · Web app](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3)**: Pre-release. Dictionaries and rules can be updated centrally. The WorkBuddy URL has not yet been verified; the browser files need the matching online service.
+| Version | Download and notes | Use |
+|---|---|---|
+| **V1.25 · Windows desktop** | [Release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25) · [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe) | Offline transcription and G-code/STL export; more consistent difficult terms and better long-label fitting. |
+| **V1.3 · Web app** | [Pre-release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | Browser access; dictionaries and rules are updated centrally. The WorkBuddy URL has not yet been verified; the browser files need the matching service. |
+| `DOTv1.23.exe` | [Notes](docs/README-v1.23.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.23/DOTv1.23.exe) | Editable pinyin labels and reading choices. |
+| `DOTv1.22.exe` | [Notes](docs/README-v1.22.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.22/DOTv1.22.exe) | 239 printer profiles and broader compatibility. |
+| `DOTv1.21.exe` | [Notes](docs/README-v1.21.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.21/DOTv1.21.exe) | Faster startup and pre-export checks, more consistent dots. |
+| `DOTv1.2.exe` | [Notes](docs/README-v1.2.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.2/DOTv1.2.exe) | Available for users who need this build. |
 
-Both editions are checked against multiple current official standards and related guidelines, with dictionaries expanded and reviewed through authoritative references and real-world feedback. In repeated checks, word division and reading choices for common difficult terms became more consistent, and the printed dots matched expectations more closely. V1.3 updates are delivered through the online service, while the released V1.25 desktop build remains fully offline and does not include this server-side update. See the release notes above.
+Both editions are checked against multiple current official standards and related guidelines, with dictionaries expanded and reviewed through authoritative references and real-world feedback. In repeated checks, word division and reading choices for common difficult terms became more consistent, and the printed dots matched expectations more closely. V1.3 updates are delivered through the online service, while V1.25 remains fully offline and does not include this server-side update. See the release notes for each version.
 
-### Earlier downloads
-
-**Browse [Releases](https://github.com/raymondzoufangzhen/DOT/releases) for all builds**
-
-| File | Notes |
-|---|---|
-| `DOTv1.23.exe` | Earlier version, Windows 10 / 11 (64-bit), about 18 MB |
-| `DOTv1.22.exe` | Earlier version, still downloadable |
-| `DOTv1.21.exe` | Older version, still downloadable |
-| `DOTv1.2.exe` | Older version, still downloadable |
-
-Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
-
-> **What's new in V1.23**: the dot preview now has editable pinyin labels. Polyphonic characters with competing readings always show full pinyin plus a numeric tone; other Chinese characters stay hidden until clicked. Click again to cycle through **all** candidate readings of a polyphonic character (e.g. 长 zhǎng → cháng); single-reading characters do not cycle — click the pinyin itself to type a reading. A new setting offers *minimal* vs *full* annotation, where full mode shows every pinyin while keeping ambiguous polyphonic characters highlighted in yellow. Once a reading is chosen, the preview, G-code and STL stay in sync. See the [V1.23 notes](docs/README-v1.23.en.md).
+> **V1.23 notes**: the dot preview now has editable pinyin labels. Polyphonic characters with competing readings always show full pinyin plus a numeric tone; other Chinese characters stay hidden until clicked. Click again to cycle through **all** candidate readings of a polyphonic character (e.g. 长 zhǎng → cháng); single-reading characters do not cycle — click the pinyin itself to type a reading. A new setting offers *minimal* vs *full* annotation, where full mode shows every pinyin while keeping ambiguous polyphonic characters highlighted in yellow. Once a reading is chosen, the preview, G-code and STL stay in sync. See the [V1.23 notes](docs/README-v1.23.en.md).
 
 Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
@@ -164,4 +157,4 @@ Closed source, all rights reserved. Free to use for personal, teaching and other
 
 See [LICENSE](LICENSE) for the full terms, which govern.
 
-Dot positions follow the current Chinese national braille standard; the dot geometry and its parameters are this project's own implementation.
+Dot positions follow the current national braille standard and related guidelines; dictionaries and transcription results are reviewed and expanded through authoritative references and real-world feedback.

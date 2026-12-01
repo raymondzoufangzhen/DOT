@@ -21,25 +21,18 @@
 
 ## 下载
 
-### 新版发行
+**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases) 查看并下载各版本。** 项目按版本持续更新，各版本的程序与说明并存。
 
-- **[V1.25 · Windows 单机版](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25)**：最新正式版，免安装，可离线转写并导出 G-code 或 STL。常见易错词的转写更稳定，长标签打印适配更好。[下载 DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe)
-- **[V1.3 · 网页版](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3)**：预发行。词库和规则可在服务端统一更新。WorkBuddy 在线地址尚未验证；浏览器附件需配合服务端运行。
+| 版本 | 下载与说明 | 适用场景 |
+|---|---|---|
+| **V1.25 · Windows 单机版** | [发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25) · [下载 DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe) | 可离线转写并导出 G-code 或 STL；常见易错词更稳定，长标签适配更好。 |
+| **V1.3 · 网页版** | [预发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | 浏览器访问，词库和规则由服务端统一更新；WorkBuddy 在线地址尚未验证，浏览器附件需配合服务端运行。 |
+| `DOTv1.23.exe` | [说明](docs/README-v1.23.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.23/DOTv1.23.exe) | 可调拼音标签、多音字读音轮换。 |
+| `DOTv1.22.exe` | [说明](docs/README-v1.22.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.22/DOTv1.22.exe) | 239 台机型与更广适配范围。 |
+| `DOTv1.21.exe` | [说明](docs/README-v1.21.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.21/DOTv1.21.exe) | 启动与导出前检查更快，打印点位更稳定。 |
+| `DOTv1.2.exe` | [说明](docs/README-v1.2.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.2/DOTv1.2.exe) | 保留下载的早期构建。 |
 
-两版持续依据多项现行官方标准和相关规范核对转写效果，词库依据权威资料和实际使用反馈不断扩充、复核。抽样复核中，常见易错词的断连和读音更稳定，打印出的盲文点位与预期更一致。V1.3 的更新集中在服务端，打开网页即可使用；已发布的 V1.25 单机版仍提供离线能力，但不含这轮服务端更新。详见上方发行说明。
-
-### 旧版下载
-
-**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases) 查看各版本**
-
-| 文件 | 说明 |
-|---|---|
-| `DOTv1.23.exe` | 历史版，Windows 10 / 11（64 位），约 18 MB |
-| `DOTv1.22.exe` | 历史版，保留可下载 |
-| `DOTv1.21.exe` | 更早版本，保留可下载 |
-| `DOTv1.2.exe` | 更早版本，保留可下载 |
-
-各版本的程序与文档并存，旧版不会被覆盖：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
+两版持续依据多项现行官方标准和相关规范核对转写效果，词库依据权威资料和实际使用反馈不断扩充、复核。抽样复核中，常见易错词的断连和读音更稳定，打印出的盲文点位与预期更一致。V1.3 的更新集中在服务端，打开网页即可使用；V1.25 单机版可离线使用，但不含这轮服务端更新。详见各版本发行说明。
 
 > **V1.23 更新**：点阵预览新增可调拼音标签——发音有疑义的多音字常显全拼+调号，其余汉字点开后才显示；再点汉字时，多音字轮换全部候选读音（如「长」zhǎng→cháng），单音字不轮换、改读音请点拼音区手工输入。设置里新增「极简标音 / 全部标音」，全部标音常显所有拼音且疑义多音字仍黄色高亮。读音调整后，预览、G-code 与 STL 同步一致。详见 [V1.23 说明](docs/README-v1.23.md)。
 
@@ -137,7 +130,7 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 **V1.22**
 
-- 机型池扩至 **239 台 / 47 品牌**：修复新版预设的打印区字符串解析，找回被静默丢弃的 12 台；另扩充 13 台新机型
+- 机型覆盖扩大到 **239 台 / 47 品牌**：补齐此前遗漏的机型，并新增 13 台经过适配的机型。
 - 新增机型全部完成适配验证（239/239），启动流程按机型自动匹配，避免向不支持的机型发送不兼容指令。
 - 机型适配覆盖更多打印平台，原有 Klipper 使用体验保持不变；对兼容性明确的差异给出清楚提示，避免输出可能不被支持的文件。
 - 原有 214 台机型的导出效果保持不变；界面标题同步为 V1.22

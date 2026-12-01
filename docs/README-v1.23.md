@@ -12,16 +12,16 @@
 
 ## 下载
 
-**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest) 下载最新版**
+**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases) 查看各版本**
 
 | 文件 | 说明 |
 |---|---|
-| `DOTv1.23.exe` | **最新版**，Windows 10 / 11（64 位），约 18 MB |
+| `DOTv1.23.exe` | Windows 10 / 11（64 位），约 18 MB |
 | `DOTv1.22.exe` | 上一版，保留可下载 |
-| `DOTv1.21.exe` | 更早版本，保留可下载 |
-| `DOTv1.2.exe` | 更早版本，保留可下载 |
+| `DOTv1.21.exe` | 保留可下载 |
+| `DOTv1.2.exe` | 保留可下载 |
 
-各版本的程序与文档并存，旧版不会被覆盖：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
+各版本的程序与文档并存，持续更新，不覆盖既有下载：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
 
 单文件绿色版，免安装，也不需要额外运行库。复制到任意目录双击即可运行。
 
@@ -109,7 +109,7 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 ## 版本
 
-**V1.23**（当前版本）
+**V1.23**
 
 - 点阵预览按疑义显示拼音：有疑义的多音字常显全拼+调号；其它汉字透明占位，点后才显示。多音字点汉字轮换全部候选读音，单音字不轮换、只显示拼音，需要改时手工输入
 - 设置中新增「极简标音 / 全部标音」：极简按需显示，全部标音常显所有拼音且疑义多音字仍黄色高亮；点拼音区可手工输入全拼+调号。读音调整后，预览、G-code 与 STL 同步一致
@@ -123,11 +123,11 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 - 原有 214 台机型的导出效果保持不变；界面标题同步为 V1.22
 - 启动与结束设置的核对覆盖从 7 台扩至 **70 台**，参考多家厂商公开资料交叉确认；机型选择窗口直接显示核对级别，供打印前参考。
 
-历史版本：
+其他版本：
 
 | 版本 | 说明 | 文档 | 程序 |
 |---|---|---|---|
-| **V1.23** | 当前版本，可调拼音标签、多音字读音轮换与极简/全部标音 | [README-v1.23.md](README-v1.23.md) | `DOTv1.23.exe` |
+| **V1.23** | 可调拼音标签、多音字读音轮换与极简/全部标音 | [README-v1.23.md](README-v1.23.md) | `DOTv1.23.exe` |
 | V1.22 | 239 台机型、适配范围更广 | [README-v1.22.md](README-v1.22.md) | `DOTv1.22.exe` |
 | V1.21 | 打开更快、检查更快、打印点位更稳定 | [README-v1.21.md](README-v1.21.md) | `DOTv1.21.exe` |
 | V1.2 | 214 机型池、动态字数上限、独立机型窗口、中英切换 | [README-v1.2.md](README-v1.2.md) | `DOTv1.2.exe` |

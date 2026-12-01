@@ -14,14 +14,14 @@
 
 ## 下载
 
-**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest) 下载最新版**
+**前往 [Releases](https://github.com/raymondzoufangzhen/DOT/releases) 查看各版本**
 
 | 文件 | 说明 |
 |---|---|
-| `DOTv1.21.exe` | **最新版**，Windows 10 / 11（64 位），约 17 MB |
+| `DOTv1.21.exe` | Windows 10 / 11（64 位），约 17 MB |
 | `DOTv1.2.exe` | 上一版，保留可下载 |
 
-各版本的程序与文档并存，旧版不会被覆盖：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
+各版本的程序与文档并存，持续更新，不覆盖既有下载：[全部版本](https://github.com/raymondzoufangzhen/DOT/releases)。
 
 单文件绿色版，免安装，也不需要额外运行库。复制到任意目录双击即可运行。
 
@@ -97,18 +97,18 @@ Marlin、RepRapFirmware、Repetier 机型不在支持范围。
 
 ## 版本
 
-**V1.21**（当前版本）
+**V1.21**
 
 - 打开窗口即完成准备，首个按键不再停顿
 - 导出前检查更快速，长文本等待时间明显缩短，检查提示保持一致
 - 打印点位参数统一维护，输出更稳定一致，减少因参数不一致带来的偏差。
 - 界面标题同步为 V1.21
 
-历史版本：
+其他版本：
 
 | 版本 | 说明 | 文档 | 程序 |
 |---|---|---|---|
-| **V1.21** | 当前版本，打开更快、检查更快、打印点位更稳定 | [README-v1.21.md](docs/README-v1.21.md) | `DOTv1.21.exe` |
+| **V1.21** | 打开更快、检查更快、打印点位更稳定 | [README-v1.21.md](docs/README-v1.21.md) | `DOTv1.21.exe` |
 | V1.2 | 214 机型池、动态字数上限、独立机型窗口、中英切换 | [README-v1.2.md](docs/README-v1.2.md) | `DOTv1.2.exe` |
 
 ---

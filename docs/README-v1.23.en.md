@@ -10,16 +10,16 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 ## Download
 
-**Get the latest build from [Releases](https://github.com/raymondzoufangzhen/DOT/releases/latest)**
+**Browse [Releases](https://github.com/raymondzoufangzhen/DOT/releases) for all builds**
 
 | File | Notes |
 |---|---|
-| `DOTv1.23.exe` | **Latest**, Windows 10 / 11 (64-bit), about 18 MB |
-| `DOTv1.22.exe` | Previous version, still downloadable |
-| `DOTv1.21.exe` | Older version, still downloadable |
-| `DOTv1.2.exe` | Older version, still downloadable |
+| `DOTv1.23.exe` | Windows 10 / 11 (64-bit), about 18 MB |
+| `DOTv1.22.exe` | Still downloadable |
+| `DOTv1.21.exe` | Still downloadable |
+| `DOTv1.2.exe` | Still downloadable |
 
-Every release keeps its own build and documentation — older versions are never overwritten: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
+Each release keeps its own build and documentation; updates are published separately and downloads remain available: [all releases](https://github.com/raymondzoufangzhen/DOT/releases).
 
 Single-file portable build. No installer and no extra runtime libraries. Copy it anywhere and double-click.
 
@@ -107,7 +107,7 @@ Since no single material suits every situation, the program defaults to PETG for
 
 ## Version
 
-**V1.23** (current)
+**V1.23**
 
 - Preview pinyin labels are now clickable: polyphonic characters cycle through every candidate reading on each Hanzi click; single-reading characters only reveal their pinyin and are edited by hand.
 - A new **Minimal / Show all** setting controls pinyin visibility: Show all keeps every reading visible while ambiguous polyphonic characters stay yellow-highlighted. Once a reading is chosen, the preview, G-code and STL stay in sync.
@@ -121,11 +121,11 @@ Since no single material suits every situation, the program defaults to PETG for
 - Output for the original 214 machines remains unchanged. Window title reports V1.22
 - Verification coverage grows from 7 to **70 machines**, using several official manufacturer references. The printer picker shows the verification level; the information is for reference before printing.
 
-Previous versions:
+Other versions:
 
 | Version | Notes | Docs | Build |
 |---|---|---|---|
-| **V1.23** | Current: editable pinyin labels in the preview | [README-v1.23.en.md](README-v1.23.en.md) | `DOTv1.23.exe` |
+| **V1.23** | Editable pinyin labels in the preview | [README-v1.23.en.md](README-v1.23.en.md) | `DOTv1.23.exe` |
 | V1.22 | 239 printer profiles, broader compatibility | [README-v1.22.en.md](README-v1.22.en.md) | `DOTv1.22.exe` |
 | V1.21 | Faster first key and pre-export checks, more consistent dots | [README-v1.21.en.md](README-v1.21.en.md) | `DOTv1.21.exe` |
 | V1.2 | 214-printer pool, dynamic character limit, dedicated printer window, Chinese/English UI | [README-v1.2.en.md](README-v1.2.en.md) | `DOTv1.2.exe` |
@@ -144,4 +144,4 @@ Closed source, all rights reserved. Free to use for personal, teaching and other
 
 See [LICENSE](../LICENSE) for the full terms, which govern.
 
-Dot positions follow the current Chinese national braille standard; the dot geometry and its parameters are this project's own implementation.
+Dot positions follow the current national braille standard and related guidelines; dictionaries and transcription results are reviewed and expanded through authoritative references and real-world feedback.
