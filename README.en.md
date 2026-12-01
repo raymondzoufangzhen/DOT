@@ -23,12 +23,12 @@ Type text → preview the dots live → export G-code → send it to the printer
 
 | Product line | Version | Download and notes | Use |
 |---|---|---|---|
+| Web app | V1.3 | [Release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | Browser access; dictionaries and rules are updated centrally on the server, ready to use in the browser. |
 | Windows desktop | V1.25 | [Release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25) · [Download DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe) | Offline transcription and G-code/STL export; more consistent difficult terms and better long-label fitting. |
 | Windows desktop | V1.23 | [Notes](docs/README-v1.23.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.23/DOTv1.23.exe) | Editable pinyin labels and reading choices. |
 | Windows desktop | V1.22 | [Notes](docs/README-v1.22.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.22/DOTv1.22.exe) | 239 printer profiles and broader compatibility. |
 | Windows desktop | V1.21 | [Notes](docs/README-v1.21.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.21/DOTv1.21.exe) | Faster startup and pre-export checks, more consistent dots. |
 | Windows desktop | V1.2 | [Notes](docs/README-v1.2.en.md) · [Download](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.2/DOTv1.2.exe) | Available for users who need this build. |
-| Web app | V1.3 | [Pre-release notes](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | Browser access; dictionaries and rules are updated centrally. The WorkBuddy URL has not yet been verified; the browser files need the matching service. |
 
 Both editions are checked against multiple current official standards and related guidelines, with dictionaries expanded and reviewed through authoritative references and real-world feedback. In repeated checks, word division and reading choices for common difficult terms became more consistent, and the printed dots matched expectations more closely. V1.3 updates are delivered through the online service, while V1.25 remains fully offline and does not include this server-side update. See the release notes for each version.
 

@@ -25,12 +25,12 @@
 
 | 产品线 | 版本 | 下载与说明 | 适用场景 |
 |---|---|---|---|
+| 网页版 | V1.3 | [发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | 浏览器访问，词库和规则由服务端统一更新，打开网页即可使用。 |
 | Windows 单机版 | V1.25 | [发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.25) · [下载 DOTv1.25.exe](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.25/DOTv1.25.exe) | 可离线转写并导出 G-code 或 STL；常见易错词更稳定，长标签适配更好。 |
 | Windows 单机版 | V1.23 | [说明](docs/README-v1.23.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.23/DOTv1.23.exe) | 可调拼音标签、多音字读音轮换。 |
 | Windows 单机版 | V1.22 | [说明](docs/README-v1.22.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.22/DOTv1.22.exe) | 239 台机型与更广适配范围。 |
 | Windows 单机版 | V1.21 | [说明](docs/README-v1.21.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.21/DOTv1.21.exe) | 启动与导出前检查更快，打印点位更稳定。 |
 | Windows 单机版 | V1.2 | [说明](docs/README-v1.2.md) · [下载](https://github.com/raymondzoufangzhen/DOT/releases/download/v1.2/DOTv1.2.exe) | 供需要该版本的用户使用。 |
-| 网页版 | V1.3 | [预发行说明](https://github.com/raymondzoufangzhen/DOT/releases/tag/v1.3) | 浏览器访问，词库和规则由服务端统一更新；WorkBuddy 在线地址尚未验证，浏览器附件需配合服务端运行。 |
 
 两版持续依据多项现行官方标准和相关规范核对转写效果，词库依据权威资料和实际使用反馈不断扩充、复核。抽样复核中，常见易错词的断连和读音更稳定，打印出的盲文点位与预期更一致。V1.3 的更新集中在服务端，打开网页即可使用；V1.25 单机版可离线使用，但不含这轮服务端更新。详见各版本发行说明。
 
